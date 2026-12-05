@@ -19,3 +19,4 @@ payload:
   - DOMAIN,iosantiabuse-pa.googleapis.com
   - DOMAIN,www.googleapis.com
   - DOMAIN,maps.googleapis.com
+  - DOMAIN,stun3.l.google.com
