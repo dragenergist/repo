@@ -30,6 +30,7 @@ payload:
 - DOMAIN-SUFFIX,tplinkcloud.com
 - DOMAIN-SUFFIX,split.io
 - DOMAIN-SUFFIX,google.ru
+- DOMAIN-SUFFIX,hf.co
 # - DOMAIN,updates.cdn-apple.com
 - OR,((DOMAIN-SUFFIX,ru),(DOMAIN-SUFFIX,su),(DOMAIN-SUFFIX,moscow),(DOMAIN-WILDCARD,xn--*))
 - IP-ASN,44386 # Ozon
