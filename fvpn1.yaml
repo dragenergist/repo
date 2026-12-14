@@ -1,7 +1,7 @@
 payload:
   - GEOSITE,TIKTOK
   - GEOSITE,GOOGLE-GEMINI
-  - GEOSITE,YOUTUBE
+#  - GEOSITE,YOUTUBE
   - DOMAIN-SUFFIX,twitch.tv
   - DOMAIN-SUFFIX,playlist.ttvnw.net
   - DOMAIN-SUFFIX,dscr.akamai.net
