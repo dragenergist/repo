@@ -38,4 +38,5 @@ payload:
 - IP-ASN,57976 # Blizzard
 - IP-CIDR,213.248.110.0/24 # Что-то iPhone'овское
 - IP-CIDR,109.200.195.0/26 # PoE Stockholm
+- IP-CIDR,134.168.255.0/24 # PoE Moscow
 
