@@ -20,3 +20,4 @@ payload:
   - DOMAIN,www.googleapis.com
   - DOMAIN,maps.googleapis.com
   - DOMAIN,stun3.l.google.com
+  - DOMAIN,instantmessaging-pa.googleapis.com
