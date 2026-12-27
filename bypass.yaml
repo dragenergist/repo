@@ -32,6 +32,7 @@ payload:
 - DOMAIN-SUFFIX,google.ru
 - DOMAIN-SUFFIX,hf.co
 - DOMAIN-SUFFIX,geetest.com
+- DOMAIN-SUFFIX,hcaptcha.com
 - OR,((DOMAIN-SUFFIX,ru),(DOMAIN-SUFFIX,su),(DOMAIN-SUFFIX,moscow),(DOMAIN-WILDCARD,xn--*))
 - IP-ASN,44386 # Ozon
 - IP-ASN,22697 # Roblox
