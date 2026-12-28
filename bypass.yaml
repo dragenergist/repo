@@ -34,6 +34,7 @@ payload:
 - DOMAIN-SUFFIX,geetest.com
 - DOMAIN-SUFFIX,hcaptcha.com
 - DOMAIN,updates.cdn-apple.com
+- DOMAIN-SUFFIX,buzzoola.com
 - OR,((DOMAIN-SUFFIX,ru),(DOMAIN-SUFFIX,su),(DOMAIN-SUFFIX,moscow),(DOMAIN-WILDCARD,xn--*))
 - IP-ASN,44386 # Ozon
 - IP-ASN,22697 # Roblox
