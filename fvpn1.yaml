@@ -23,3 +23,4 @@ payload:
   - DOMAIN,instantmessaging-pa.googleapis.com
   - DOMAIN,news.google.com
   - DOMAIN,meetings.googleapis.com
+  - DOMAIN-SUFFIX,gvt1.com
